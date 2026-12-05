@@ -48,12 +48,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@logtape/logtape": "^2.4.2",
+    "@logtape/logtape": "^2.4.3",
     "@resolid/app": "workspace:^"
   },
   "devDependencies": {
-    "@logtape/file": "^2.4.2",
-    "tsdown": "^0.23.7"
+    "@logtape/file": "^2.4.3",
+    "tsdown": "^0.23.8"
   },
   "peerDependencies": {
     "@logtape/file": "^2.4.2"

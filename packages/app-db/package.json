@@ -60,7 +60,7 @@
     "@types/better-sqlite3": "^9.6.0",
     "@types/pg": "^8.23.1",
     "kysely": "^0.29.9",
-    "tsdown": "^0.23.7"
+    "tsdown": "^0.23.8"
   },
   "peerDependencies": {
     "better-sqlite3": "^13.2.0",

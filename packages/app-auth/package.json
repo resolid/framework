@@ -57,7 +57,7 @@
     "@resolid/app-db": "workspace:^",
     "kysely": "^0.29.9",
     "react-router": "^8.5.3",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "zod": "^4.6.7"
   },
   "peerDependencies": {

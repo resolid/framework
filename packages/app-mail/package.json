@@ -43,10 +43,10 @@
   },
   "dependencies": {
     "@resolid/app": "workspace:^",
-    "nodemailer": "^10.6.1"
+    "nodemailer": "^10.6.3"
   },
   "devDependencies": {
-    "tsdown": "^0.23.7"
+    "tsdown": "^0.23.8"
   },
   "engines": {
     "node": "^22.22.0 || >=24"
