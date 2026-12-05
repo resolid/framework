@@ -42,11 +42,17 @@ export const app = await createApp({
       connection: new MySqlConnection({
         tableName: { prefix: env.RX_DB_TABLE_PREFIX },
         poolOptions: {
-          uri: env.RX_DB_URI,
-          ssl: {
-            ca: env.RX_DB_SSL_CA.replaceAll(/\\n/gm, "\n"),
-            rejectUnauthorized: false,
-          },
+          host: env.RX_DB_HOST,
+          port: Number(env.RX_DB_PORT),
+          user: env.RX_DB_USER,
+          password: env.RX_DB_PASSWORD,
+          database: env.RX_DB_DATABASE,
+          ssl:
+            String(env.RX_DB_SSL).trim().toLowerCase() == "true"
+              ? {
+                  rejectUnauthorized: true,
+                }
+              : undefined,
         },
       }),
       logger: __DEV__,

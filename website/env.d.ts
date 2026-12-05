@@ -6,8 +6,12 @@ declare namespace NodeJS {
 
     readonly RX_CACHE_REDIS: string;
 
-    readonly RX_DB_URI: string;
-    readonly RX_DB_SSL_CA: string;
+    readonly RX_DB_HOST: string;
+    readonly RX_DB_PORT: number;
+    readonly RX_DB_USER: string;
+    readonly RX_DB_PASSWORD: string;
+    readonly RX_DB_DATABASE: string;
+    readonly RX_DB_SSL: boolean;
     readonly RX_DB_TABLE_PREFIX: string;
 
     readonly RX_COOKIE_SECRET: string;
